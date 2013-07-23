@@ -6,5 +6,6 @@
  2013.7.24 version 0.18-beta<br>
 
 <h1>资源列表</h1>
-<a href="https://github.com/alibaba/mdrill/wiki/info" target="_blank">mdrill介绍</a><br>
-
+<ul>
+<li><a href="https://github.com/alibaba/mdrill/wiki/info" target="_blank">mdrill介绍</a></li>
+</ul>
