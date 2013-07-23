@@ -14,9 +14,9 @@
 
 <h1>mdrill Core contributors</h1>
 <ul>
-<li>子落</li><li>含光</li><li>士远</li><li>木晗</li><li>逸客</li><li>张壮</li><li>凌凝</li>
+<li>子落、含光、士远、木晗、逸客、张壮、凌凝</li>
 </ul>
 <h1>jstorm Core contributors</h1>
 <ul>
-<li>纪君祥</li><li>丙吉</li><li>陈均</li>
+<li>纪君祥、丙吉、陈均</li>
 </ul>
