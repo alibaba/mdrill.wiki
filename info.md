@@ -23,7 +23,7 @@
           <li>机器配置为10台48G内存，2T*10的硬盘的机器</li>
           <li>根据查询条件的不同，单次查询时间在5秒~60秒之间</li>
         </ul>
-        <h1><strong>海狗常见的统计功能</strong></h1>
+        <h1><strong>mdrill常见的统计功能</strong></h1>
         <ul>
           <li>查询明细以及对明细TopN排序</li>
           <li>对数据进行sum,max,min,count,avg,dist等统计</li>
