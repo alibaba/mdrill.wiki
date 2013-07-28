@@ -1,6 +1,6 @@
-<b>Question1:大量的zk报错 </b>
-1. 请使用zookeeper-3.4.5.jar以及以上版本
-2. 请注意如下几个配置
+<b>Question1:大量的zk报错 </b><br>
+1. 请使用zookeeper-3.4.5.jar以及以上版本<br>
+2. 请注意如下几个配置<br>
 <pre>
     tickTime=2000 
     initLimit=10
