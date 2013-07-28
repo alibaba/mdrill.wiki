@@ -1,4 +1,15 @@
-<b>Question1:大分组的计算和count(distinct)的讨论</b>
+<b>Question1:大量的zk报错 </b>
+1. 请使用zookeeper-3.4.5.jar以及以上版本
+2. 请注意如下几个配置
+<pre>
+    tickTime=2000 
+    initLimit=10
+    syncLimit=5
+    maxClientCnxns=300
+    maxSessionTimeout=20000
+</pre>
+<hr>
+<b>Question2:大分组的计算和count(distinct)的讨论</b>
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;根据我们在电信行业的实践，经分系统中真正决定性能的都是一些大分组查询，无法通过数据预分布进行优化。现有的MPP架构对网络带宽要求确实比较高，否则节点的处理能力很难发挥出来。总体来看，开源软件在即席统计方面的性能水平，和商业软件差距极大。数据量一大，查询一复杂，基本上就跑不出来了。<br>
 &nbsp;&nbsp;&nbsp;&nbsp;延年：大分组查询：我能不能这样理解，就是分类汇总后的组数特别多（例如uuid），这种场景会导致大量的网络IO。 针对这种情况我们采用近似计算，来解决这个IO问题，由于没整理文档，可以阅读我的开发日志。https://github.com/muyannian/higo/issues/117 与 https://github.com/muyannian/higo/issues/119	<br>
