@@ -1,4 +1,4 @@
-<b>Question1:大量的zk报错 </b><br>
+<b>大量的zk报错 </b><br>
 1. 请使用zookeeper-3.4.5.jar以及以上版本<br>
 2. 如下几个配置请根据zk的负载情况配置<br>
 <pre>
@@ -9,7 +9,7 @@
     maxSessionTimeout=20000
 </pre>
 <hr>
-<b>Question2:大分组的计算和count(distinct)的讨论</b>
+<b>大分组的计算和count(distinct)的讨论</b>
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;根据我们在电信行业的实践，经分系统中真正决定性能的都是一些大分组查询，无法通过数据预分布进行优化。现有的MPP架构对网络带宽要求确实比较高，否则节点的处理能力很难发挥出来。总体来看，开源软件在即席统计方面的性能水平，和商业软件差距极大。数据量一大，查询一复杂，基本上就跑不出来了。<br>
 &nbsp;&nbsp;&nbsp;&nbsp;延年：大分组查询：我能不能这样理解，就是分类汇总后的组数特别多（例如uuid），这种场景会导致大量的网络IO。 针对这种情况我们采用近似计算，来解决这个IO问题，由于没整理文档，可以阅读我的开发日志。https://github.com/muyannian/higo/issues/117 与 https://github.com/muyannian/higo/issues/119	<br>
@@ -17,7 +17,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;延年：回复@神通冯柯:恩，mdrill在这个地方确实采用了近似计算，用以满足我们的业务，count(distinct)的计算也是类似，供大家参考，https://github.com/muyannian/higo/wiki/distinct	<br><br>
 &nbsp;&nbsp;神通冯柯：回复@延年:嗯，很不错，尽管我个人觉得，如果group key和dist key之间存在data skew的时候，准确度恐怕很难达到你宣称的99%。不过，能满足业务需求的设计就是好设计。<br>
 <hr>
-<b>Question2:数据在内存中是如何存储的</b><br>
+<b>数据在内存中是如何存储的</b><br>
 
 1，mdrill是先进行分shard的，每个shard分布在不同的机器的不同的进程中<br>
 2, 每个shard是按照时间进行分区的，每个分区是一个索引<br>
@@ -33,22 +33,22 @@
 6.	由于每次逆旋都需要消耗时间，当lur被淘汰的时候，将逆旋的结果保留到硬盘中，以备下次使用。<br>
 
 <hr>
-<b>Question3:mdrill依赖于一个jstorm的系统，我不是很理解mdrill的系统架构中是怎么使用jstorm这样的流式计算的？</b><br>
+<b>mdrill依赖于一个jstorm的系统，我不是很理解mdrill的系统架构中是怎么使用jstorm这样的流式计算的？</b><br>
 mdrill使用jstorm做任务的监控和管理，如果某个任务挂了 nimbus会通过心跳的方式识别迁移该任务。并没有使用jstorm的流计算<br>
 
 <hr>
-<b>Question4:如果我要部署一个mdrill的集群，zmq是必须在每个节点上面都安装部署么？</b><br>
+<b>如果我要部署一个mdrill的集群，zmq是必须在每个节点上面都安装部署么？</b><br>
 zeromq每个节点必须安装是因为,jstorm 依赖zeromq<br>
 
 <hr>
-<b>Question5:./bluewhale mdrill index 创建索引的时候，{hdfs源数据地址}有没有什么格式上的要求，另外，{清洗多少天的数据}这个参数的含义具体是什么样子的？</b><br>
+<b>./bluewhale mdrill index 创建索引的时候，{hdfs源数据地址}有没有什么格式上的要求，另外，{清洗多少天的数据}这个参数的含义具体是什么样子的？</b><br>
 1.hdfs源数据地址  必须有啊 安装文档有说明 ，数据要按照日期分区 ，并且要有 thedate字段 。<br>
 2.清洗多少天数据是因为这样，有很多系统只要求保存最近1年或一个月的数据，超过1年或一个月希望能踢出之前旧的数据 <br>
 就是过期的数据希望能清理掉 <br>
 3.数据是按照一定分隔符分割开的 ，默认文件格式为sequencefile格式（云梯标准格式），当然也可以设定为文本的格式 <br>
 
 <hr>
-<b>Question6:另外就是mdrill什么时候会将hdfs上面的index文件download到本地?我看文档里面没有涉及到这个步骤，是不是在“启动表”的时候？
+<b>另外就是mdrill什么时候会将hdfs上面的index文件download到本地?我看文档里面没有涉及到这个步骤，是不是在“启动表”的时候？
 </b><br>
 启动的时候会download,然后 没间隔5分钟，会检查一下 校验文件vertify,如果那个分区的vertify不一致 ，那个索引重新下载<br>
 创建完的索引 目录有一个vertify文件  <br>
