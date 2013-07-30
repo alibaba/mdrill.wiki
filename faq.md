@@ -48,7 +48,7 @@ zeromq每个节点必须安装是因为,jstorm 依赖zeromq<br>
 3.数据是按照一定分隔符分割开的 ，默认文件格式为sequencefile格式（云梯标准格式），当然也可以设定为文本的格式 <br>
 
 <hr>
-<b>Question5:另外就是mdrill什么时候会将hdfs上面的index文件download到本地?我看文档里面没有涉及到这个步骤，是不是在“启动表”的时候？
+<b>Question6:另外就是mdrill什么时候会将hdfs上面的index文件download到本地?我看文档里面没有涉及到这个步骤，是不是在“启动表”的时候？
 </b><br>
 启动的时候会download,然后 没间隔5分钟，会检查一下 校验文件vertify,如果那个分区的vertify不一致 ，那个索引重新下载<br>
 创建完的索引 目录有一个vertify文件  <br>
