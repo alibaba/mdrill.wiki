@@ -63,5 +63,8 @@ zeromq每个节点必须安装是因为,jstorm 依赖zeromq<br>
 
 另外hadoop 2.05-alpha版本 我不建议使用，目前还不能作为生产环境使用，一般都是供hadoop爱好者 研究源码用的<br>
 
-
+<hr>
+<b>如何编译源码</b><br>
+采用maven编译，编译命令为<br>
+mvn clean && mvn package   assembly:assembly<br>
 
