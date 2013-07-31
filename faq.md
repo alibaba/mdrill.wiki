@@ -68,3 +68,16 @@ zeromq每个节点必须安装是因为,jstorm 依赖zeromq<br>
 采用maven编译，编译命令为<br>
 mvn clean && mvn package   assembly:assembly<br>
 
+
+<hr>
+<b>创建索引时候我的分隔符为\001或\t如何设定啊</b><br>
+目前可以通过 设置为default和tab来表示\001和\t<br>
+示例如下 <br>
+./bluewhale higo index fact_seller_all_d /data/fact_seller_all_d 1000 20010101 seq default <br>
+./bluewhale higo index fact_seller_all_d /data/fact_seller_all_d 1000 20010101 seq tab<br>
+
+<hr>
+<b>执行创建索引的命令后无任何反应</b><br>
+./bluewhale higo index fact_seller_all_d /data/fact_seller_all_d 10 20010101 seq default <br>
+1、先确定原始数据目录是否存在，是否是按照日期分区<br>
+2.这里的10这个参数，表示只对最近10天的索引进行创建，确保存在最近10天的分区目录，以及最近10天的分区目录要有数据<br>
