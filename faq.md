@@ -83,22 +83,9 @@ mvn clean && mvn package   assembly:assembly<br>
 2.这里的10这个参数，表示只对最近10天的索引进行创建，确保存在最近10天的分区目录，以及最近10天的分区目录要有数据<br>
 
 <hr>
-<b>报错：
+<b>报错：出现-data-hs_err_pid13033.log文件或者日志中提升下述信息
 VirtualPortDispatch [INFO] Received invalid message directed at port 516. Dropping...</b><br>
 1.清理 storm.local.dir<br>
 2.确保 storm.local.dir有读写权限，硬盘可用<br>
-其他参考信息<br>
-Looks like the supervisor and worker on machine 1 are having trouble communicating with each other over local disk. Do the daemons on that machine have proper permissions to write and delete to the local dir configured on that machine for Storm?<br>
+3.确保安装正确的zeroMq版本，如果是64位系统，可以使用我传的这个https://github.com/alibaba/mdrill/tree/master/software
 
-The "invalid port" errors you're seeing are normal, they can happen while workers are being moved around (so a message is sent to a task before that worker discovers that the task now exists somewhere else).<br>
-
-Another possibility is that the load on the machine is too high so processes are taking a really long time to start up (causing Nimbus and Supervisor to get crazy with shutdowns and reassignment. Did you override any of these configurations:<br>
-
-1. supervisor.worker.start.timeout.secs<br>
-2. nimbus.task.timeout.secs<br>
-3. supervisor.worker.timeout.secs<br>
-4. nimbus.task.launch.secs<br>
-
-The possibility that these timeouts are the problem is unlikely though given the strange behavior in the supervisor logs.<br>
-
--Nathan
