@@ -87,5 +87,5 @@ mvn clean && mvn package   assembly:assembly<br>
 VirtualPortDispatch [INFO] Received invalid message directed at port 516. Dropping...</b><br>
 1.清理 storm.local.dir<br>
 2.确保 storm.local.dir有读写权限，硬盘可用<br>
-3.确保安装正确的zeroMq版本，如果是64位系统，可以使用我传的这个https://github.com/alibaba/mdrill/tree/master/software
+3.确保安装正确的zeroMq和jzmq版本，如果是64位系统，可以使用我传的这个https://github.com/alibaba/mdrill/tree/master/software
 
