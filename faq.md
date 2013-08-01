@@ -83,6 +83,11 @@ mvn clean && mvn package   assembly:assembly<br>
 2.这里的10这个参数，表示只对最近10天的索引进行创建，确保存在最近10天的分区目录，以及最近10天的分区目录要有数据<br>
 
 <hr>
+<b>higo.shards.count+higo.mergeServer.count怎么理解</b><br>
+higo.shards.count+higo.mergeServer.count =启动的总的进程数 
+higo.shards.count：表示启动的shard数量，一个shard就是一个存储索引的solr
+higo.mergeServer.count:表示启动的merger server的数量，一个merger server也是一个solr，但是他没有索引，仅仅用于合并shard的数据
+<hr>
 <b>报错：出现-data-hs_err_pid13033.log文件或者日志中提升下述信息
 VirtualPortDispatch [INFO] Received invalid message directed at port 516. Dropping...</b><br>
 1.清理 storm.local.dir<br>
