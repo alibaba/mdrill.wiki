@@ -89,3 +89,34 @@ VirtualPortDispatch [INFO] Received invalid message directed at port 516. Droppi
 2.确保 storm.local.dir有读写权限，硬盘可用<br>
 3.确保安装正确的zeroMq和jzmq版本，如果是64位系统，可以使用我传的这个https://github.com/alibaba/mdrill/tree/master/software
 
+<hr>
+<b>配置文件中的 worker.childopts与 higo.merge.ports有什么区别</b><br>
+worker.childopts用来标记 这台机器可以启动那些端口<br>
+higo.merge.ports用来标记 这些端口中那些是merger server的端口 <br>
+
+<hr>
+<b>配置文件中的 worker.childopts与 higo.merge.ports有什么区别</b><br>
+worker.childopts用来标记 这台机器可以启动那些端口<br>
+higo.merge.ports用来标记 这些端口中那些是merger server的端口 <br>
+
+那我这样配置行么？<br>
+<pre>
+ supervisor.slots.ports:
+    - 6701
+    - 6702
+    - 6703
+    - 6704
+    - 6705
+    - 6706
+    - 6707
+    - 6708
+    - 6601
+    - 6602
+    - 6603
+    - 6604
+ higo.merge.ports: "6601,6602,6603,6604"
+</pre>
+这样是不是指定了8个shard端口和4个mage端口？<br>
+答，一般一台机器启动一个merger server就够了 ，没必要启动那么多<br>
+就一个6601 吧  merger server 不需要那么多的 <br>
+merger server只管理合并数据，shard才是资源使用大户<br>
