@@ -120,3 +120,39 @@ higo.merge.ports用来标记 这些端口中那些是merger server的端口 <br>
 答，一般一台机器启动一个merger server就够了 ，没必要启动那么多<br>
 就一个6601 吧  merger server 不需要那么多的 <br>
 merger server只管理合并数据，shard才是资源使用大户<br>
+
+
+<u>继续问</u><br>
+<pre>
+ supervisor.slots.ports:
+    - 6701
+    - 6702
+    - 6601
+ higo.merge.ports: "6601"
+</pre>
+那这样就是每个节点2个shard，1个mege？<br>
+<u>继续答</u><br>
+这个要 跟higo.shards.count+higo.mergeServer.count  一同工作  ，有可能你分配了 很多端口 但是 higo.shards.count+higo.mergeServer.count你就设置了3个，那么就只使用3个<br>
+比如说 你有100台机器 ，但你只配置了3个  ，就会在这100台机器中选3个来启动，余下的都空闲 <br>
+
+<u>继续问</u><br>
+higo.shards.count 2 <br>
+higo.mergeServer.count 1<br>
+这样是控制每个节点的吧
+
+<u>答</u><br>
+不是的 <br>
+这个是控制整体的 <br>
+<pre>
+supervisor.slots.ports:
+    - 6701
+    - 6702
+    - 6601
+ higo.merge.ports: "6601"  
+</pre>
+ 这个配置表上 你一台机器上 可以分配3个进程，如果6台的话  你可以分配18个进程<br>
+<pre>
+higo.shards.count 2
+higo.mergeServer.count 1 
+</pre>
+ 表示你会在这18个进程中抽取3个进程 <br>
