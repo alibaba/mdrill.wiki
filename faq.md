@@ -161,3 +161,7 @@ higo.shards.count 2
 higo.mergeServer.count 1 
 </pre>
  表示你会在这18个进程中抽取3个进程 <br>
+<hr>
+<b>storm.local.dir与nimbus.host这俩配置是干啥的</b><br>
+ storm 有一个总的调度叫nimbus类似hadoop的namenode与jobtracker  在那台机器上启动nimbus这个host就设置为那台<br>
+storm.local.dir 因为storm本身工作需要一个工作空间  ，需要分配一个目录<br>
