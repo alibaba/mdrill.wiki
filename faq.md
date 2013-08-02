@@ -99,11 +99,6 @@ VirtualPortDispatch [INFO] Received invalid message directed at port 516. Droppi
 worker.childopts用来标记 这台机器可以启动那些端口<br>
 higo.merge.ports用来标记 这些端口中那些是merger server的端口 <br>
 
-<hr>
-<b>配置文件中的 worker.childopts与 higo.merge.ports有什么区别</b><br>
-worker.childopts用来标记 这台机器可以启动那些端口<br>
-higo.merge.ports用来标记 这些端口中那些是merger server的端口 <br>
-
 那我这样配置行么？<br>
 <pre>
  supervisor.slots.ports:
