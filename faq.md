@@ -194,5 +194,6 @@ Caused by: java.io.EOFException
 
 </pre>
 答：<br>
-1，请检查 hadoop 版本是否一致，如果不一致 请改下pom.xml中的hadoop版本或者直接替换编译好的lib下的跟hadoop相关的jar包 <br>
-2. 请检查hadoop是否是可用的状态 <br>
+1.请检查 hadoop 版本是否一致，如果不一致 请改下pom.xml中的hadoop版本或者直接替换编译好的lib下的跟hadoop相关的jar包 <br>
+2.请检查hadoop是否是可用的状态 <br>
+3.注意下，storm.yaml里的hadoop.conf.dir参数是否配置正确 <br>
