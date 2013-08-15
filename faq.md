@@ -160,3 +160,39 @@ higo.mergeServer.count 1
 <b>storm.local.dir与nimbus.host这俩配置是干啥的</b><br>
  storm 有一个总的调度叫nimbus类似hadoop的namenode与jobtracker  在那台机器上启动nimbus这个host就设置为那台<br>
 storm.local.dir 因为storm本身工作需要一个工作空间  ，需要分配一个目录<br>
+
+
+<hr>
+<b>
+higo execute [create, ./creat.sql]报错,建表失败啊，可能啥问题？
+</b><br>
+典型的报错信息如下<br>
+<pre>
+Exception in thread "main" java.io.IOException: Call to h252020/172.16.252.20:9000 failed on local 
+exception: java.io.EOFException
+        at org.apache.hadoop.ipc.Client.wrapException(Client.java:775)
+        at org.apache.hadoop.ipc.Client.call(Client.java:743)
+        at org.apache.hadoop.ipc.RPC$Invoker.invoke(RPC.java:220)
+        at $Proxy0.getProtocolVersion(Unknown Source)
+        at org.apache.hadoop.ipc.RPC.getProxy(RPC.java:359)
+        at org.apache.hadoop.hdfs.DFSClient.createRPCNamenode(DFSClient.java:106)
+        at org.apache.hadoop.hdfs.DFSClient.<init>(DFSClient.java:207)
+        at org.apache.hadoop.hdfs.DFSClient.<init>(DFSClient.java:170)
+        at org.apache.hadoop.hdfs.DistributedFileSystem.initialize(DistributedFileSystem.java:82)
+        at org.apache.hadoop.fs.FileSystem.createFileSystem(FileSystem.java:1378)
+        at org.apache.hadoop.fs.FileSystem.access$200(FileSystem.java:66)
+        at org.apache.hadoop.fs.FileSystem$Cache.get(FileSystem.java:1390)
+        at org.apache.hadoop.fs.FileSystem.get(FileSystem.java:196)
+        at org.apache.hadoop.fs.FileSystem.get(FileSystem.java:95)
+        at com.alimama.mdrill.topology.MdrillMain.createtable(MdrillMain.java:73)
+        at com.alimama.mdrill.topology.MdrillMain.main(MdrillMain.java:44)
+        at com.alimama.bluewhale.core.drpc.Mdrill.main(Mdrill.java:11)
+Caused by: java.io.EOFException
+        at java.io.DataInputStream.readInt(DataInputStream.java:375)
+        at org.apache.hadoop.ipc.Client$Connection.receiveResponse(Client.java:501)
+        at org.apache.hadoop.ipc.Client$Connection.run(Client.java:446)
+
+</pre>
+答：<br>
+1，请检查 hadoop 版本是否一致，如果不一致 请改下pom.xml中的hadoop版本或者直接替换编译好的lib下的跟hadoop相关的jar包 <br>
+2. 请检查hadoop是否是可用的状态 <br>
