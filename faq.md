@@ -197,3 +197,20 @@ Caused by: java.io.EOFException
 1.请检查 hadoop 版本是否一致，如果不一致 请改下pom.xml中的hadoop版本或者直接替换编译好的lib下的跟hadoop相关的jar包 <br>
 2.请检查hadoop是否是可用的状态 <br>
 3.注意下，storm.yaml里的hadoop.conf.dir参数是否配置正确 <br>
+
+1、	不知道海狗是否有使用solrCloud？如果有的话，是否需要先起一个zk的服务器？在集群发布的时候，如何保证zk的服务器机器可以先启？如果没有使用solrCloud，那请问是如何解决solr的集群问题的？<br>
+目前还没有使用，集群是通过storm来实现的，相当于每个storm的worker进程，启动一个solr实例，storm会管理 solr的心跳，档机后的任务迁移问题<br>
+
+2、	不知道海狗在原来solr的基础上有哪些改进？<br>
+参考这个地址吧 https://github.com/alibaba/mdrill/blob/master/doc/improve.docx?raw=true<br>
+
+3、	海狗是如何使用solr的？是使用solr原生自带的jetty服务器？还是将solr嵌在应用中，对solr做了一定程度的包装？是如何进行包装的？<br>
+采用嵌入式的方式启动的<br>
+4、	海狗是否支持多core？如果支持的话，请问是如何进行管理的？<br>
+每台机器启动多个进程，每个进程都是通过storm来管理<br>
+5、	海狗是如何建立数据的？如果数据格式有所改变，请问是如何进行更新的？数据索引是如何重建的？<br>
+目前确实不能更新，数据都是T+1的，通过每天执行一遍mapreduce建立<br>
+
+
+
+
