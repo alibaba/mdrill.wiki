@@ -214,3 +214,13 @@ Caused by: java.io.EOFException
 
 
 
+<h1>全文检索模式如果配置</h1>
+首先 配置storm.yaml<br>
+higo.mode.s_ods_log_p4pclick: "@fdt@nonzipout@"   如果数据不是特别大，一天也就几个亿 可以存储在本地，全文检索<br>
+ higo.mode.ods_allpv_ad_d: "@hdfs@fdt@sigment:5@blocksize:1073741824@iosortmb:256@igDataChange@"   如果数据特别大（百亿级别） 数据存储在hdfs上进行全文检索<br>
+
+然后 创建表的时候 记得设置存储原始数据<br>
+./bluewhale mdrill create ./c.sql  true<br>
+
+全文检索模式 支持如下几种数据类型 string,tlong ,tdobule,text 其中text为分词的数据类型<br>
+全文检索模式 不能进行统计 ，只能进行TOPN的匹配 <br>
