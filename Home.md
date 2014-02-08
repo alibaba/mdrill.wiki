@@ -31,7 +31,6 @@ mdrill是由阿里妈妈开源的一套数据的软件，针对TB级数据量，
  2014.02.08 version 0.20.7-alpha cache改进 <a href="https://github.com/alibaba/mdrill/wiki/0.20.7">see detail</a>  (推荐版本。 <a href="http://yunpan.taobao.com/share/link/662RdRlqL" target="_blank">点击这里下载</a> 。依赖的zeromq从<a href="http://yunpan.cn/QGp3QIMaBbnpy" target="_blank">这里下载</a>) <br>
 
  
- http://yunpan.taobao.com/share/link/662RdRlqL
  <h1>版本源码路径</h1>
  https://github.com/alibaba/mdrill/tree/master/release  <br>
 
