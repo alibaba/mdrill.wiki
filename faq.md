@@ -292,3 +292,10 @@ solr 本身也是这样干的
 开心延年<myn@163.com> 17:16:41 
 solr的facet 其实也是近似的结果
 </pre>
+
+<h1>分隔符使用-会报错是什么原因</h1>
+<pre>
+hadoop的ToolRunner.run(conf, index, jobValues);会吞到-这个符号，所以要转义一下
+将分隔符换成  16@2d ，代替  -
+
+</pre>
