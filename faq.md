@@ -299,3 +299,25 @@ hadoop的ToolRunner.run(conf, index, jobValues);会吞到-这个符号，所以�
 将分隔符换成  16@2d ，代替  -
 
 </pre>
+
+<h1>全文检索模式，数据存储在hdfs上，那几个参数的解释</h1>
+<pre>
+
+需要这样配置 
+ higo.mode.ods_allpv_ad_d: "@hdfs@fdt@sigment:15@blocksize:1073741824@iosortmb:256@igDataChange@" 
+ higo.index.parallel.ods_allpv_ad_d: 40
+不过强烈不建议 这样搞    
+mdrill(313945135)  13:20:32
+呵呵好
+开心延年<myn@163.com>  13:20:48
+这个表 之所以放到hdfs上 是因为每天的数据量太大了  我本地硬盘不够 迫于无奈 才 放上去的
+每天100多个亿 还都是长文本  创建索引后 20多个T  我每台机器 才20个T  10天硬盘就存满了 
+开心延年<myn@163.com>  13:24:39
+ higo.mode.ods_allpv_ad_d: "@hdfs@fdt@sigment:15@blocksize:1073741824@iosortmb:256@igDataChange@" 
+@hdfs@ 表示使用HDFS进行检索 （数据不会COPY到本地）
+@fdt@  表示只会进行全文检索 而不会进行 统计 ，全文检索不会进行排序
+@sigment:15@  如果不配置 一个shard生成1个索引，但是当数据量特别大的时候，可以生成多个索引 
+@blocksize:1073741824@  使用hdfs模式 ，块的大小 要给大一些 会提升查询速度
+@igDataChange@    这个大家可以不加，表示 忽略目录时间错和文件大小的变化，意味着 之前创建过索引的日期，如果有改动了，不会重新生成索引  
+
+</pre>
