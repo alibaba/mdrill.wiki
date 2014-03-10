@@ -11,4 +11,12 @@
 <br>提供实时的INSERT，接入基于流方式的实时数据源.
 <br>基本的实现方式为基于hdfs的binlog+checkpoint+内存buffer.
 </li>
+
+
+<li> version 0.21:
+
+<br>提供实时的Update(update or add)，并支持线程安全的累加。用以支持计数和多个数据源JOIN到同一张表里。
+<br>支持Delete.
+<br>数据一致性采用最终一致性.
+</li>
 </ul>
