@@ -53,7 +53,13 @@ mdrill是由阿里妈妈开源的一套数据的软件，针对TB级数据量，
   <tr>
     <td width="197" valign="top"><p>14年2月</p></td>
     <td width="197" valign="top"><p>3200亿</p></td>
-    <td width="248" valign="top"><p>目前只有11台机器，硬盘使用率30%</p></td>
+    <td width="248" valign="top"><p>11台机器，硬盘使用率30%</p></td>
+  </tr>
+  
+  <tr>
+    <td width="197" valign="top"><p>14年3月28日</p></td>
+    <td width="197" valign="top"><p>4900亿</p></td>
+    <td width="248" valign="top"><p>11台机器，硬盘使用率60%</p></td>
   </tr>
 </table>
 
@@ -73,20 +79,20 @@ mdrill是由阿里妈妈开源的一套数据的软件，针对TB级数据量，
  2014.01.14 version 0.20.5-alpha bug fix (<a href="http://yunpan.cn/QzP6H2vfgW5k8" target="_blank">下载</a>) <br>
  2014.01.26 version 0.20.6-alpha bug fix (<a href="http://yunpan.taobao.com/share/link/N62RcRYGa" target="_blank">下载</a>) <br>
  2014.02.08 version 0.20.7-alpha cache改进 <a href="https://github.com/alibaba/mdrill/wiki/0.20.7">see detail</a>  (<a href="http://yunpan.taobao.com/share/link/662RdRlqL" target="_blank">点击这里下载</a> 。) <br>
- 2014.02.18 version 0.20.8.3-alpha bugfix&&重写调度&&优化 <a href="https://github.com/alibaba/mdrill/wiki/0.20.8">see detail</a>  (<a href="http://yunpan.taobao.com/share/link/862RiROZx" target="_blank">点击这里下载</a><br>
- 2014.03.05 version 0.20.9-beta bugfix <a href="https://github.com/alibaba/mdrill/wiki/0.20.9">see detail</a>  (<b>推荐版本</b>。 <a href="http://yunpan.taobao.com/share/link/862RqRFhx" target="_blank">点击这里下载</a> 。依赖的zeromq从<a href="http://yunpan.cn/QGp3QIMaBbnpy" target="_blank">这里下载</a>) <br>
+ 2014.02.18 version 0.20.8.3-alpha bugfix&&重写调度&&优化 <a href="https://github.com/alibaba/mdrill/wiki/0.20.8">see detail</a>  (<a href="http://yunpan.taobao.com/share/link/862RiROZx" target="_blank">点击这里下载</a>)<br>
+ 2014.03.05 version 0.20.9-beta bugfix <a href="https://github.com/alibaba/mdrill/wiki/0.20.9">see detail</a>  (<b>推荐版本</b>。 <a href="http://yunpan.taobao.com/share/link/862RqRFhx" target="_blank">点击这里下载</a> 。依赖的zeromq从<a href="http://yunpan.alibaba.com/share/link/463RLR7lN" target="_blank">这里下载</a>) <br>
+ 2014.03.28 version 0.21.1-alpha update模式的开发  (开发中的版本，请不要使用。<a href="http://yunpan.taobao.com/share/link/863R1R43x" target="_blank">点击这里获取源码</a> ) <br>
+ 2014.06.29 version 0.22.1-beta 大幅度提高查询速度  (推荐版本，之前的索引需要重建。<a href="http://yunpan.taobao.com/share/link/O64R7RKgh" target="_blank">点击这里获取源码,自行编译</a> ) <br>
 
  
- 
- <h1>版本源码路径</h1>
- https://github.com/alibaba/mdrill/tree/master/release  <br>
-
 
 <h1>资源列表</h1>
 <ul>
 <li><a href="https://github.com/alibaba/mdrill/wiki/info" target="_blank">mdrill介绍</a></li>
-<li><a href="http://yunpan.cn/QUDeVwrMQPjc4" target="_blank">mdrill介绍PPT</a></li>
+<li><a href="http://yunpan.alibaba.com/share/link/563RLR7lM" target="_blank">mdrill介绍PPT</a></li>
 <li><a href="https://github.com/alibaba/mdrill/blob/master/doc/INSTALL.docx?raw=true" target="_blank">安装部署</a></li>
+<li><a href="https://github.com/alibaba/mdrill/blob/master/doc/INSTALL_SINGLE.txt?raw=true" target="_blank">单机版安装部署</a></li>
+
 <li><a href="https://github.com/alibaba/mdrill/blob/master/doc/MSql.docx?raw=true" target="_blank">sql使用手册</a></li>
 <li><a href="https://github.com/alibaba/mdrill/wiki/plan" target="_blank">版本开发计划</a></li>
 <li><a href="https://github.com/alibaba/mdrill/wiki/adhoc" target="_blank">阿里妈妈-AdHoc-基于mdrill的大数据自助分析平台</a></li>
@@ -100,6 +106,11 @@ mdrill是由阿里妈妈开源的一套数据的软件，针对TB级数据量，
 <ul>
 <li><a href="https://github.com/muyannian">母延年(子落)</a>、<a href="http://user.qzone.qq.com/2253209">秦剑(含光)</a>、<a href="https://github.com/bwzheng2010">郑博文(士远)</a>、陈鹏(伯时)、木晗、逸客、张壮、凌凝</li>
 </ul>
+<h1>mdrill Doc contributors</h1>
+<ul>
+<li>范宜坚(@yehaozi)</li>
+</ul>
+
 <h1>jstorm Core contributors <a href="https://github.com/alibaba/jstorm" target="_blank">点击进入</a></h1>
 <ul>
 <li><a href="https://github.com/longdafeng">封仲淹(纪君祥)</a>、<a href="https://github.com/tumen">李鑫(丙吉)</a>、<a href="https://github.com/muyannian">母延年(子落)</a>、<a href="https://github.com/zhouxinxust">周鑫(陈均)</a></li>
