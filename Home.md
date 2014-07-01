@@ -10,7 +10,6 @@ mdrill是由阿里妈妈开源的一套数据的软件，针对TB级数据量，
 <b>3.支持实时数据导入：</b>在仅有10台机器的情况下，支持每天10亿级别（高峰每小时2亿）的实时导入。<br>
 <b>4.响应时间快：</b>列存储、倒排索引、高效的数据压缩、内存计算，各种缓存、分区、分布式处理等等这些技术，使得mdrill可以仅在几秒到几十秒的时间分析百亿级别的数据。<br>
 <b>5.低成本：</b>目前在阿里adhoc仅仅使用10台48G内存的PC机，但确存储了超过千亿规模的数据。<br>
-<b>6.全文检索模式：</b>强大的条件设置，任意组合，无论难易秒级预览，每天160亿的数据随意筛选。<br>
 
 
 
@@ -43,7 +42,7 @@ mdrill是由阿里妈妈开源的一套数据的软件，针对TB级数据量，
 <li><a href="http://yunpan.alibaba.com/share/link/563RLR7lM" target="_blank">mdrill介绍PPT</a></li>
 <li><a href="https://github.com/alibaba/mdrill/blob/master/doc/INSTALL.docx?raw=true" target="_blank">安装部署(由延年早期提供)</a></li>
 <li><a href="https://github.com/alibaba/mdrill/blob/master/doc/INSTALL_SINGLE.txt" target="_blank">单机版安装部署（由范宜坚(@yehaozi)提供）</a></li>
-<li><a href="https://github.com/alibaba/mdrill/blob/master/doc/LeDrill_install.pdf" target="_blank">基于kafka的实时模式部署（由联想研究院提供）</a></li>
+<li><a href="https://github.com/alibaba/mdrill/blob/master/doc/ledrill.doc.zip" target="_blank">基于kafka的实时模式部署（由联想研究院提供）</a></li>
 
 <li><a href="https://github.com/alibaba/mdrill/blob/master/doc/MSql.docx?raw=true" target="_blank">sql使用手册</a></li>
 <li><a href="https://github.com/alibaba/mdrill/wiki/plan" target="_blank">版本开发计划</a></li>
@@ -57,7 +56,7 @@ mdrill是由阿里妈妈开源的一套数据的软件，针对TB级数据量，
 <h1>mdrill contributors</h1>
 <ul>
 <li><a href="https://github.com/muyannian">母延年(子落)</a>、<a href="http://user.qzone.qq.com/2253209">秦剑(含光)</a>、<a href="https://github.com/bwzheng2010">郑博文(士远)</a>、陈鹏(伯时)、木晗、逸客、张壮、凌凝</li>
-<li>谷磊(联想)、刘宏凯(联想)、孙磊(联想)、范宜坚(@yehaozi)</li>
+<li><a href="http://www.cnblogs.com/jasonkoo/">谷磊</a>(QQ506413250)、刘宏凯(QQ23276998)、孙磊(QQ29130962)、范宜坚(@yehaozi)</li>
 </ul>
 
 <h1>jstorm Core contributors <a href="https://github.com/alibaba/jstorm" target="_blank">点击进入</a></h1>
