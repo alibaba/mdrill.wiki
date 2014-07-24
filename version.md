@@ -1,5 +1,14 @@
- 2013.07.24 version 0.18-beta  初始化版本  <br>
- 2013.08.07 version 0.18.1-beta bug fix <a href="https://github.com/alibaba/mdrill/wiki/018_1">see detail</a>  <br>
+
+***
+ 推荐版本
+
+2014.07.24 version 0.22.2-beta 代码重构&bugfix&细节优化  (推荐版本 0.22之前的索引要重建。<a href="https://github.com/muyannian/higo/blob/master/release/0.22.2-beta/0.22.2_beta.src.zip?raw=true" target="_blank">点击这里获取源码,自行编译</a>  依赖的zeromq从<a href="http://yunpan.alibaba.com/share/link/463RLR7lN" target="_blank">这里下载</a>) <br>
+
+***
+
+
+2013.07.24 version 0.18-beta  初始化版本  <br>
+2013.08.07 version 0.18.1-beta bug fix <a href="https://github.com/alibaba/mdrill/wiki/018_1">see detail</a>  <br>
  2013.08.17 version 0.18.2-beta speed up <a href="https://github.com/alibaba/mdrill/wiki/018_2">see detail</a>  (<a href="http://yunpan.cn/QXn4tRAzx8NIL" target="_blank">下载</a>) <br>
  2013.09.01 version 0.19-alpha HA by replication <a href="https://github.com/alibaba/mdrill/wiki/019_alpha">see detail</a>  (此版本需要一定时间的测试与调整，慎用) <br>
  2013.09.26 version 0.19.1-beta Bug Fix <a href="https://github.com/alibaba/mdrill/wiki/019_beta_1">see detail</a>  (<a href="http://yunpan.cn/QGprqdtDD7r2x" target="_blank">下载</a>) <br>
