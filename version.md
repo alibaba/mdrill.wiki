@@ -1,7 +1,7 @@
 ***
 #  推荐版本
 
-2014.07.25 version 0.22.2.1-beta (0.22.2版本的细节优化）  <a href="https://github.com/muyannian/higo/blob/master/release/0.22.2.1-beta/0.22.2.1_beta.src.zip?raw=true" target="_blank">获取源码</a>  <br>
+2014.07.25 version 0.22.2.1-beta (0.22.2版本的细节优化）  <a href="https://github.com/muyannian/higo/blob/master/release/0.22.2.1-beta/0.22.2.1_beta.src.zip?raw=true" target="_blank">点击这里获取源码</a>  <br>
  依赖的zeromq从<a href="https://github.com/muyannian/higo/tree/master/zeromq" target="_blank">这里下载</a><br>
 
 ***
