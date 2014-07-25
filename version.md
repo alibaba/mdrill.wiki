@@ -1,7 +1,7 @@
 ***
 #  推荐版本
 
-2014.07.24 version 0.22.2-beta 代码重构&bugfix&细节优化  (0.22之前的索引要重建。<a href="https://github.com/muyannian/higo/blob/master/release/0.22.2-beta/0.22.2_beta.src.zip?raw=true" target="_blank">点击这里获取源码,自行编译</a> ) <br>
+2014.07.25 version 0.22.2.1-beta 细节优化  <a href="https://github.com/muyannian/higo/blob/master/release/0.22.2.1-beta/0.22.2.1_beta.src.zip?raw=true" target="_blank">获取源码</a> ) <br>
  依赖的zeromq从<a href="https://github.com/muyannian/higo/tree/master/zeromq" target="_blank">这里下载</a><br>
 
 ***
@@ -28,4 +28,5 @@
  2014.06.29 version 0.22.1-beta <a href="https://github.com/alibaba/mdrill/blob/master/doc/Mdrill%E9%A1%B9%E7%9B%AE%E5%9C%A8lucene%E7%9A%84%E6%94%B9%E8%BF%9B%E4%B8%8A%E7%9A%8410%E7%82%B9%E5%BF%83%E5%BE%97.docx?raw=true">大幅度提高查询速度</a>  (之前的索引需要重建。<a href="http://yunpan.taobao.com/share/link/J64R7RKiW" target="_blank">点击这里获取源码,自行编译</a> ) <br>
 
 2014.07.24 version 0.22.2-beta 代码重构&bugfix&细节优化  (0.22之前的索引要重建。<a href="https://github.com/muyannian/higo/blob/master/release/0.22.2-beta/0.22.2_beta.src.zip?raw=true" target="_blank">点击这里获取源码,自行编译</a>) <br>
+2014.07.25 version 0.22.2.1-beta 细节优化  <a href="https://github.com/muyannian/higo/blob/master/release/0.22.2.1-beta/0.22.2.1_beta.src.zip?raw=true" target="_blank">获取源码</a> ) <br>
 
